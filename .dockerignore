@@ -1,0 +1,10 @@
+node_modules
+server/node_modules
+server/dist
+web/node_modules
+web/dist
+data
+server/data
+.env
+.git
+*.log

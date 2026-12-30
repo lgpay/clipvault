@@ -1,0 +1,12 @@
+{
+  "name": "private-cloud-clipboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted private cloud clipboard for text, images, and files",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:web": "npm --prefix web run dev",
+    "build": "npm --prefix web run build && npm --prefix server run build",
+    "start": "node server/dist/index.js"
+  }
+}

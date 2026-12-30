@@ -1,0 +1,20 @@
+services:
+  cloud-clipboard:
+    build: .
+    image: private-cloud-clipboard:latest
+    container_name: cloud-clipboard
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      - TZ=Asia/Shanghai
+      - ADMIN_USER=${ADMIN_USER:-admin}
+      - ADMIN_PASS=${ADMIN_PASS:-change_me_strong_password}
+      - SESSION_SECRET=${SESSION_SECRET:-}
+      - PUBLIC_BASE_URL=${PUBLIC_BASE_URL:-}
+      - MAX_FILE_SIZE_MB=${MAX_FILE_SIZE_MB:-1024}
+      - CHUNK_SIZE_MB=${CHUNK_SIZE_MB:-5}
+      - DEFAULT_TTL_HOURS=${DEFAULT_TTL_HOURS:-168}
+      - COOKIE_SECURE=${COOKIE_SECURE:-auto}
+    volumes:
+      - ./data:/data

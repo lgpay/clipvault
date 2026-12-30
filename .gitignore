@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+server/node_modules/
+web/node_modules/
+
+# Build outputs
+dist/
+server/dist/
+web/dist/
+
+# Runtime data & secrets
+data/
+server/data/
+.env
+.env.local
+*.db
+*.db-shm
+*.db-wal
+.secret
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
