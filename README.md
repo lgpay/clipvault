@@ -1,6 +1,6 @@
-# 私人云剪贴板（Private Cloud Clipboard）
+# ClipVault
 
-单人私有自托管的跨端云剪贴板服务。支持**文本、图片、最大 1GB 大文件**的粘贴上传、实时同步、在线编辑、分类管理、可控外链分享与开放 API。
+**ClipVault** 是一款单人私有自托管的跨端云剪贴板服务。支持**文本、图片、最大 1GB 大文件**的粘贴上传、实时同步、在线编辑、分类管理、可控外链分享与开放 API。
 
 ## 核心特性
 - **双视图设计**：默认**流式视图**（全局 `Ctrl+V` 粘贴与全屏拖拽上传）+ **分类管理列表**（按全部/文件/图片/文本/已分享筛选、搜索、排序与批量删除）。
@@ -18,7 +18,7 @@
 ### 方式一：直接使用预构建镜像（Docker Hub / GHCR）
 ```bash
 docker run -d \
-  --name cloud-clipboard \
+  --name clipvault \
   --restart unless-stopped \
   -p 127.0.0.1:8080:8080 \
   -e TZ=Asia/Shanghai \
@@ -27,9 +27,9 @@ docker run -d \
   -e PUBLIC_BASE_URL=https://clip.example.com \
   -e MAX_FILE_SIZE_MB=1024 \
   -v $(pwd)/data:/data \
-  ghcr.io/lgpay/private-cloud-clipboard:latest
+  ghcr.io/lgpay/clipvault:latest
 ```
-> 若已推送至 Docker Hub，可将镜像地址替换为 `<your-dockerhub-user>/private-cloud-clipboard:latest`。
+> 若已推送至 Docker Hub，可将镜像地址替换为 `<your-dockerhub-user>/clipvault:latest`。
 
 ### 方式二：源码 Docker Compose 构建部署
 

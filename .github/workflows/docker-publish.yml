@@ -68,7 +68,7 @@ jobs:
           TAGS="ghcr.io/${REPO_LOWER}:latest,ghcr.io/${REPO_LOWER}:${VERSION}"
           if [ "${{ steps.dockerhub_check.outputs.enabled }}" = "true" ]; then
             DH_USER=$(echo "$DOCKERHUB_USERNAME" | tr '[:upper:]' '[:lower:]')
-            TAGS="${TAGS},${DH_USER}/private-cloud-clipboard:latest,${DH_USER}/private-cloud-clipboard:${VERSION}"
+            TAGS="${TAGS},${DH_USER}/clipvault:latest,${DH_USER}/clipvault:${VERSION}"
           fi
           echo "tags=${TAGS}" >> "$GITHUB_OUTPUT"
 

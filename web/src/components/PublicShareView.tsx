@@ -76,7 +76,7 @@ export function PublicShareView({ code }: PublicShareViewProps) {
               <Clipboard className="w-4 h-4" />
             </div>
             <div>
-              <div className="text-sm font-bold text-slate-900 dark:text-white">云剪贴板分享</div>
+              <div className="text-sm font-bold text-slate-900 dark:text-white">ClipVault 分享</div>
               <div className="text-[11px] text-slate-400">单条安全外链</div>
             </div>
           </div>

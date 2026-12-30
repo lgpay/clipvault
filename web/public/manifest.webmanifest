@@ -1,6 +1,6 @@
 {
-  "name": "私人云剪贴板",
-  "short_name": "云剪贴板",
+  "name": "ClipVault · 私人云剪贴板",
+  "short_name": "ClipVault",
   "description": "跨端同步文本、图片与大文件的私人云剪贴板",
   "start_url": "/",
   "display": "standalone",

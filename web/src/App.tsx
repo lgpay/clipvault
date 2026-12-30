@@ -471,7 +471,7 @@ function MainApp() {
             </div>
             <div className="leading-tight">
               <div className="text-sm font-bold text-slate-900 dark:text-white tracking-tight">
-                云剪贴板
+                ClipVault
               </div>
               <div className="text-[10px] text-slate-400 flex items-center gap-1">
                 {sseConnected ? (

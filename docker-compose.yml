@@ -1,8 +1,8 @@
 services:
-  cloud-clipboard:
+  clipvault:
     build: .
-    image: private-cloud-clipboard:latest
-    container_name: cloud-clipboard
+    image: clipvault:latest
+    container_name: clipvault
     restart: unless-stopped
     ports:
       - "127.0.0.1:8080:8080"

@@ -1,8 +1,8 @@
 {
-  "name": "private-cloud-clipboard",
+  "name": "clipvault",
   "version": "1.0.0",
   "private": true,
-  "description": "Self-hosted private cloud clipboard for text, images, and files",
+  "description": "ClipVault — Self-hosted private cloud clipboard for text, images, and up to 1GB files",
   "scripts": {
     "dev:server": "npm --prefix server run dev",
     "dev:web": "npm --prefix web run dev",

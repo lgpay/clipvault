@@ -35,10 +35,10 @@ export function LoginView({ onSuccess }: LoginViewProps) {
             <Clipboard className="w-6 h-6" />
           </div>
           <h1 className="text-xl font-bold text-slate-900 dark:text-white tracking-tight">
-            私人云剪贴板
+            ClipVault
           </h1>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-            安全跨端同步文本、图片与 1GB 大文件
+            私人云剪贴板 · 跨端同步文本、图片与 1GB 大文件
           </p>
         </div>
 
