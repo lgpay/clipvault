@@ -27,9 +27,9 @@ docker run -d \
   -e PUBLIC_BASE_URL=https://clip.example.com \
   -e MAX_FILE_SIZE_MB=1024 \
   -v $(pwd)/data:/data \
-  ghcr.io/lgpay/clipvault:latest
+  lgpay/clipvault:latest
 ```
-> 若已推送至 Docker Hub，可将镜像地址替换为 `<your-dockerhub-user>/clipvault:latest`。
+> 也可使用 GitHub Container Registry 镜像：`ghcr.io/lgpay/clipvault:latest`。
 
 ### 方式二：源码 Docker Compose 构建部署
 
